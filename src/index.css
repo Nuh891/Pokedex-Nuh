@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+
+  --bg-primary: #DC0A2D; /* Iconic Pokédex Red shell */
+  --bg-surface: #FFFFFF; /* Clean card/screen background */
+  --bg-screen: #232323; /* Dark bezel / secondary screen */
+  --accent-blue: #28AAFD; /* Glowing Pokédex sensor lens */
+  --accent-yellow: #FFCB05; /* Pokémon logo gold for highlights */
+  --text-main: #1D1D1D;
+
+  --bg-tile: #F1F5F9;
+  --bg-member: #ECFDF5;
+  --bg-good: #D1FAE5;
+  --text-muted: #475569;
+  --text-good: #064E3B;
+  --text-danger: #B91C1C;
+  --text-link: #1E40AF;
+  --line: #CBD5E1;
+  --line-strong: #64748B;
+  --line-member: #047857;
+  --focus: #1D4ED8;
+  --stat-bar: #DC0A2D;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg-primary: #B00824;
+  --bg-surface: #1B1D21;
+  --bg-screen: #0E0F11;
+  --text-main: #F3F4F6;
+
+  --bg-tile: #2B2E35;
+  --bg-member: #12302A;
+  --bg-good: #14532D;
+  --text-muted: #B6BDC9;
+  --text-good: #DCFCE7;
+  --text-danger: #FCA5A5;
+  --text-link: #8EC5FF;
+  --line: #454A54;
+  --line-strong: #8B93A1;
+  --line-member: #34D399;
+  --focus: #FFCB05;
+  --stat-bar: #FF6B80;
+}
+
+@theme inline {
+  --color-primary: var(--bg-primary);
+  --color-surface: var(--bg-surface);
+  --color-screen: var(--bg-screen);
+  --color-lens: var(--accent-blue);
+  --color-gold: var(--accent-yellow);
+  --color-main: var(--text-main);
+  --color-tile: var(--bg-tile);
+  --color-member: var(--bg-member);
+  --color-good: var(--bg-good);
+  --color-muted: var(--text-muted);
+  --color-danger: var(--text-danger);
+  --color-link: var(--text-link);
+  --color-line: var(--line);
+  --color-strong: var(--line-strong);
+  --color-focus: var(--focus);
+  --color-stat: var(--stat-bar);
+  --text-color-good: var(--text-good);
+  --border-color-member: var(--line-member);
+}
+
+@layer base {
+  button,
+  select,
+  input,
+  summary {
+    min-height: 44px;
+  }
+
+  summary {
+    align-content: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

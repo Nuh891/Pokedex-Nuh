@@ -1,0 +1,2092 @@
+[
+  {
+    "id": 1,
+    "name": "Bulbasaur",
+    "types": [
+      "Grass",
+      "Poison"
+    ],
+    "height": 0.7,
+    "weight": 6.9,
+    "baseExperience": 64,
+    "abilities": [
+      {
+        "name": "Overgrow",
+        "isHidden": false
+      },
+      {
+        "name": "Chlorophyll",
+        "isHidden": true
+      }
+    ],
+    "stats": [
+      {
+        "name": "HP",
+        "shortName": "HP",
+        "value": 45
+      },
+      {
+        "name": "Attack",
+        "shortName": "Attack",
+        "value": 49
+      },
+      {
+        "name": "Defense",
+        "shortName": "Defense",
+        "value": 49
+      },
+      {
+        "name": "Special Attack",
+        "shortName": "Sp. Atk",
+        "value": 65
+      },
+      {
+        "name": "Special Defense",
+        "shortName": "Sp. Def",
+        "value": 65
+      },
+      {
+        "name": "Speed",
+        "shortName": "Speed",
+        "value": 45
+      }
+    ],
+    "statTotal": 318,
+    "description": "A strange seed was planted on its back at birth. The plant sprouts and grows with this Pokémon.",
+    "habitat": "Grassland",
+    "eggGroups": [
+      "Monster",
+      "Grass"
+    ],
+    "growthRate": "Medium Slow",
+    "captureRate": 45,
+    "baseHappiness": 70,
+    "evolutionStages": [
+      [
+        {
+          "id": 1,
+          "name": "Bulbasaur",
+          "requirement": ""
+        }
+      ],
+      [
+        {
+          "id": 2,
+          "name": "Ivysaur",
+          "requirement": "Level 16"
+        }
+      ],
+      [
+        {
+          "id": 3,
+          "name": "Venusaur",
+          "requirement": "Level 32"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Charmander",
+    "types": [
+      "Fire"
+    ],
+    "height": 0.6,
+    "weight": 8.5,
+    "baseExperience": 62,
+    "abilities": [
+      {
+        "name": "Blaze",
+        "isHidden": false
+      },
+      {
+        "name": "Solar Power",
+        "isHidden": true
+      }
+    ],
+    "stats": [
+      {
+        "name": "HP",
+        "shortName": "HP",
+        "value": 39
+      },
+      {
+        "name": "Attack",
+        "shortName": "Attack",
+        "value": 52
+      },
+      {
+        "name": "Defense",
+        "shortName": "Defense",
+        "value": 43
+      },
+      {
+        "name": "Special Attack",
+        "shortName": "Sp. Atk",
+        "value": 60
+      },
+      {
+        "name": "Special Defense",
+        "shortName": "Sp. Def",
+        "value": 50
+      },
+      {
+        "name": "Speed",
+        "shortName": "Speed",
+        "value": 65
+      }
+    ],
+    "statTotal": 309,
+    "description": "The flame on its tail indicates Charmander’s life force. If it is healthy, the flame burns brightly.",
+    "habitat": "Mountain",
+    "eggGroups": [
+      "Monster",
+      "Dragon"
+    ],
+    "growthRate": "Medium Slow",
+    "captureRate": 45,
+    "baseHappiness": 70,
+    "evolutionStages": [
+      [
+        {
+          "id": 4,
+          "name": "Charmander",
+          "requirement": ""
+        }
+      ],
+      [
+        {
+          "id": 5,
+          "name": "Charmeleon",
+          "requirement": "Level 16"
+        }
+      ],
+      [
+        {
+          "id": 6,
+          "name": "Charizard",
+          "requirement": "Level 36"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Charizard",
+    "types": [
+      "Fire",
+      "Flying"
+    ],
+    "height": 1.7,
+    "weight": 90.5,
+    "baseExperience": 240,
+    "abilities": [
+      {
+        "name": "Blaze",
+        "isHidden": false
+      },
+      {
+        "name": "Solar Power",
+        "isHidden": true
+      }
+    ],
+    "stats": [
+      {
+        "name": "HP",
+        "shortName": "HP",
+        "value": 78
+      },
+      {
+        "name": "Attack",
+        "shortName": "Attack",
+        "value": 84
+      },
+      {
+        "name": "Defense",
+        "shortName": "Defense",
+        "value": 78
+      },
+      {
+        "name": "Special Attack",
+        "shortName": "Sp. Atk",
+        "value": 109
+      },
+      {
+        "name": "Special Defense",
+        "shortName": "Sp. Def",
+        "value": 85
+      },
+      {
+        "name": "Speed",
+        "shortName": "Speed",
+        "value": 100
+      }
+    ],
+    "statTotal": 534,
+    "description": "Its wings can carry this Pokémon close to an altitude of 4,600 feet. It blows out fire at very high temperatures.",
+    "habitat": "Mountain",
+    "eggGroups": [
+      "Monster",
+      "Dragon"
+    ],
+    "growthRate": "Medium Slow",
+    "captureRate": 45,
+    "baseHappiness": 70,
+    "evolutionStages": [
+      [
+        {
+          "id": 4,
+          "name": "Charmander",
+          "requirement": ""
+        }
+      ],
+      [
+        {
+          "id": 5,
+          "name": "Charmeleon",
+          "requirement": "Level 16"
+        }
+      ],
+      [
+        {
+          "id": 6,
+          "name": "Charizard",
+          "requirement": "Level 36"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Squirtle",
+    "types": [
+      "Water"
+    ],
+    "height": 0.5,
+    "weight": 9,
+    "baseExperience": 63,
+    "abilities": [
+      {
+        "name": "Torrent",
+        "isHidden": false
+      },
+      {
+        "name": "Rain Dish",
+        "isHidden": true
+      }
+    ],
+    "stats": [
+      {
+        "name": "HP",
+        "shortName": "HP",
+        "value": 44
+      },
+      {
+        "name": "Attack",
+        "shortName": "Attack",
+        "value": 48
+      },
+      {
+        "name": "Defense",
+        "shortName": "Defense",
+        "value": 65
+      },
+      {
+        "name": "Special Attack",
+        "shortName": "Sp. Atk",
+        "value": 50
+      },
+      {
+        "name": "Special Defense",
+        "shortName": "Sp. Def",
+        "value": 64
+      },
+      {
+        "name": "Speed",
+        "shortName": "Speed",
+        "value": 43
+      }
+    ],
+    "statTotal": 314,
+    "description": "It hides in its shell to protect itself, then strikes back with spouts of water at every opportunity.",
+    "habitat": "Waters Edge",
+    "eggGroups": [
+      "Monster",
+      "Water 1"
+    ],
+    "growthRate": "Medium Slow",
+    "captureRate": 45,
+    "baseHappiness": 70,
+    "evolutionStages": [
+      [
+        {
+          "id": 7,
+          "name": "Squirtle",
+          "requirement": ""
+        }
+      ],
+      [
+        {
+          "id": 8,
+          "name": "Wartortle",
+          "requirement": "Level 16"
+        }
+      ],
+      [
+        {
+          "id": 9,
+          "name": "Blastoise",
+          "requirement": "Level 36"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Pikachu",
+    "types": [
+      "Electric"
+    ],
+    "height": 0.4,
+    "weight": 6,
+    "baseExperience": 112,
+    "abilities": [
+      {
+        "name": "Static",
+        "isHidden": false
+      },
+      {
+        "name": "Lightning Rod",
+        "isHidden": true
+      }
+    ],
+    "stats": [
+      {
+        "name": "HP",
+        "shortName": "HP",
+        "value": 35
+      },
+      {
+        "name": "Attack",
+        "shortName": "Attack",
+        "value": 55
+      },
+      {
+        "name": "Defense",
+        "shortName": "Defense",
+        "value": 40
+      },
+      {
+        "name": "Special Attack",
+        "shortName": "Sp. Atk",
+        "value": 50
+      },
+      {
+        "name": "Special Defense",
+        "shortName": "Sp. Def",
+        "value": 50
+      },
+      {
+        "name": "Speed",
+        "shortName": "Speed",
+        "value": 90
+      }
+    ],
+    "statTotal": 320,
+    "description": "It has small electric sacs on both its cheeks. When in a tough spot, this Pokémon discharges electricity.",
+    "habitat": "Forest",
+    "eggGroups": [
+      "Field",
+      "Fairy"
+    ],
+    "growthRate": "Medium",
+    "captureRate": 190,
+    "baseHappiness": 70,
+    "evolutionStages": [
+      [
+        {
+          "id": 172,
+          "name": "Pichu",
+          "requirement": ""
+        }
+      ],
+      [
+        {
+          "id": 25,
+          "name": "Pikachu",
+          "requirement": "Level up with high friendship"
+        }
+      ],
+      [
+        {
+          "id": 26,
+          "name": "Raichu",
+          "requirement": "Use Thunder Stone"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Vulpix",
+    "types": [
+      "Fire"
+    ],
+    "height": 0.6,
+    "weight": 9.9,
+    "baseExperience": 60,
+    "abilities": [
+      {
+        "name": "Flash Fire",
+        "isHidden": false
+      },
+      {
+        "name": "Drought",
+        "isHidden": true
+      }
+    ],
+    "stats": [
+      {
+        "name": "HP",
+        "shortName": "HP",
+        "value": 38
+      },
+      {
+        "name": "Attack",
+        "shortName": "Attack",
+        "value": 41
+      },
+      {
+        "name": "Defense",
+        "shortName": "Defense",
+        "value": 40
+      },
+      {
+        "name": "Special Attack",
+        "shortName": "Sp. Atk",
+        "value": 50
+      },
+      {
+        "name": "Special Defense",
+        "shortName": "Sp. Def",
+        "value": 65
+      },
+      {
+        "name": "Speed",
+        "shortName": "Speed",
+        "value": 65
+      }
+    ],
+    "statTotal": 299,
+    "description": "As its body grows larger, its six warm tails become more beautiful, with a more luxurious coat of fur.",
+    "habitat": "Grassland",
+    "eggGroups": [
+      "Field"
+    ],
+    "growthRate": "Medium",
+    "captureRate": 190,
+    "baseHappiness": 70,
+    "evolutionStages": [
+      [
+        {
+          "id": 37,
+          "name": "Vulpix",
+          "requirement": ""
+        }
+      ],
+      [
+        {
+          "id": 38,
+          "name": "Ninetales",
+          "requirement": "Use Fire Stone"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Jigglypuff",
+    "types": [
+      "Normal",
+      "Fairy"
+    ],
+    "height": 0.5,
+    "weight": 5.5,
+    "baseExperience": 95,
+    "abilities": [
+      {
+        "name": "Cute Charm",
+        "isHidden": false
+      },
+      {
+        "name": "Competitive",
+        "isHidden": false
+      },
+      {
+        "name": "Friend Guard",
+        "isHidden": true
+      }
+    ],
+    "stats": [
+      {
+        "name": "HP",
+        "shortName": "HP",
+        "value": 115
+      },
+      {
+        "name": "Attack",
+        "shortName": "Attack",
+        "value": 45
+      },
+      {
+        "name": "Defense",
+        "shortName": "Defense",
+        "value": 20
+      },
+      {
+        "name": "Special Attack",
+        "shortName": "Sp. Atk",
+        "value": 45
+      },
+      {
+        "name": "Special Defense",
+        "shortName": "Sp. Def",
+        "value": 25
+      },
+      {
+        "name": "Speed",
+        "shortName": "Speed",
+        "value": 20
+      }
+    ],
+    "statTotal": 270,
+    "description": "If it inflates to sing a lullaby, it can perform longer and cause sure drowsiness in its audience.",
+    "habitat": "Grassland",
+    "eggGroups": [
+      "Fairy"
+    ],
+    "growthRate": "Fast",
+    "captureRate": 170,
+    "baseHappiness": 70,
+    "evolutionStages": [
+      [
+        {
+          "id": 174,
+          "name": "Igglybuff",
+          "requirement": ""
+        }
+      ],
+      [
+        {
+          "id": 39,
+          "name": "Jigglypuff",
+          "requirement": "Level up with high friendship"
+        }
+      ],
+      [
+        {
+          "id": 40,
+          "name": "Wigglytuff",
+          "requirement": "Use Moon Stone"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 52,
+    "name": "Meowth",
+    "types": [
+      "Normal"
+    ],
+    "height": 0.4,
+    "weight": 4.2,
+    "baseExperience": 58,
+    "abilities": [
+      {
+        "name": "Pickup",
+        "isHidden": false
+      },
+      {
+        "name": "Technician",
+        "isHidden": false
+      },
+      {
+        "name": "Unnerve",
+        "isHidden": true
+      }
+    ],
+    "stats": [
+      {
+        "name": "HP",
+        "shortName": "HP",
+        "value": 40
+      },
+      {
+        "name": "Attack",
+        "shortName": "Attack",
+        "value": 45
+      },
+      {
+        "name": "Defense",
+        "shortName": "Defense",
+        "value": 35
+      },
+      {
+        "name": "Special Attack",
+        "shortName": "Sp. Atk",
+        "value": 40
+      },
+      {
+        "name": "Special Defense",
+        "shortName": "Sp. Def",
+        "value": 40
+      },
+      {
+        "name": "Speed",
+        "shortName": "Speed",
+        "value": 90
+      }
+    ],
+    "statTotal": 290,
+    "description": "It loves things that sparkle. When it sees a shiny object, the gold coin on its head shines, too.",
+    "habitat": "Urban",
+    "eggGroups": [
+      "Field"
+    ],
+    "growthRate": "Medium",
+    "captureRate": 255,
+    "baseHappiness": 70,
+    "evolutionStages": [
+      [
+        {
+          "id": 52,
+          "name": "Meowth",
+          "requirement": ""
+        }
+      ],
+      [
+        {
+          "id": 53,
+          "name": "Persian",
+          "requirement": "Level 28"
+        },
+        {
+          "id": 863,
+          "name": "Perrserker",
+          "requirement": "Level 28"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 54,
+    "name": "Psyduck",
+    "types": [
+      "Water"
+    ],
+    "height": 0.8,
+    "weight": 19.6,
+    "baseExperience": 64,
+    "abilities": [
+      {
+        "name": "Damp",
+        "isHidden": false
+      },
+      {
+        "name": "Cloud Nine",
+        "isHidden": false
+      },
+      {
+        "name": "Swift Swim",
+        "isHidden": true
+      }
+    ],
+    "stats": [
+      {
+        "name": "HP",
+        "shortName": "HP",
+        "value": 50
+      },
+      {
+        "name": "Attack",
+        "shortName": "Attack",
+        "value": 52
+      },
+      {
+        "name": "Defense",
+        "shortName": "Defense",
+        "value": 48
+      },
+      {
+        "name": "Special Attack",
+        "shortName": "Sp. Atk",
+        "value": 65
+      },
+      {
+        "name": "Special Defense",
+        "shortName": "Sp. Def",
+        "value": 50
+      },
+      {
+        "name": "Speed",
+        "shortName": "Speed",
+        "value": 55
+      }
+    ],
+    "statTotal": 320,
+    "description": "If its chronic headache peaks, it may exhibit odd powers. It seems unable to recall such an episode.",
+    "habitat": "Waters Edge",
+    "eggGroups": [
+      "Water 1",
+      "Field"
+    ],
+    "growthRate": "Medium",
+    "captureRate": 190,
+    "baseHappiness": 70,
+    "evolutionStages": [
+      [
+        {
+          "id": 54,
+          "name": "Psyduck",
+          "requirement": ""
+        }
+      ],
+      [
+        {
+          "id": 55,
+          "name": "Golduck",
+          "requirement": "Level 33"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 59,
+    "name": "Arcanine",
+    "types": [
+      "Fire"
+    ],
+    "height": 1.9,
+    "weight": 155,
+    "baseExperience": 194,
+    "abilities": [
+      {
+        "name": "Intimidate",
+        "isHidden": false
+      },
+      {
+        "name": "Flash Fire",
+        "isHidden": false
+      },
+      {
+        "name": "Justified",
+        "isHidden": true
+      }
+    ],
+    "stats": [
+      {
+        "name": "HP",
+        "shortName": "HP",
+        "value": 90
+      },
+      {
+        "name": "Attack",
+        "shortName": "Attack",
+        "value": 110
+      },
+      {
+        "name": "Defense",
+        "shortName": "Defense",
+        "value": 80
+      },
+      {
+        "name": "Special Attack",
+        "shortName": "Sp. Atk",
+        "value": 100
+      },
+      {
+        "name": "Special Defense",
+        "shortName": "Sp. Def",
+        "value": 80
+      },
+      {
+        "name": "Speed",
+        "shortName": "Speed",
+        "value": 95
+      }
+    ],
+    "statTotal": 555,
+    "description": "Its magnificent bark conveys a sense of majesty. Anyone hearing it can’t help but grovel before it.",
+    "habitat": "Grassland",
+    "eggGroups": [
+      "Field"
+    ],
+    "growthRate": "Slow",
+    "captureRate": 75,
+    "baseHappiness": 70,
+    "evolutionStages": [
+      [
+        {
+          "id": 58,
+          "name": "Growlithe",
+          "requirement": ""
+        }
+      ],
+      [
+        {
+          "id": 59,
+          "name": "Arcanine",
+          "requirement": "Use Fire Stone"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 65,
+    "name": "Alakazam",
+    "types": [
+      "Psychic"
+    ],
+    "height": 1.5,
+    "weight": 48,
+    "baseExperience": 225,
+    "abilities": [
+      {
+        "name": "Synchronize",
+        "isHidden": false
+      },
+      {
+        "name": "Inner Focus",
+        "isHidden": false
+      },
+      {
+        "name": "Magic Guard",
+        "isHidden": true
+      }
+    ],
+    "stats": [
+      {
+        "name": "HP",
+        "shortName": "HP",
+        "value": 55
+      },
+      {
+        "name": "Attack",
+        "shortName": "Attack",
+        "value": 50
+      },
+      {
+        "name": "Defense",
+        "shortName": "Defense",
+        "value": 45
+      },
+      {
+        "name": "Special Attack",
+        "shortName": "Sp. Atk",
+        "value": 135
+      },
+      {
+        "name": "Special Defense",
+        "shortName": "Sp. Def",
+        "value": 95
+      },
+      {
+        "name": "Speed",
+        "shortName": "Speed",
+        "value": 120
+      }
+    ],
+    "statTotal": 500,
+    "description": "Its brain cells multiply continually until it dies. As a result, it remembers everything.",
+    "habitat": "Urban",
+    "eggGroups": [
+      "Human-Like"
+    ],
+    "growthRate": "Medium Slow",
+    "captureRate": 50,
+    "baseHappiness": 70,
+    "evolutionStages": [
+      [
+        {
+          "id": 63,
+          "name": "Abra",
+          "requirement": ""
+        }
+      ],
+      [
+        {
+          "id": 64,
+          "name": "Kadabra",
+          "requirement": "Level 16"
+        }
+      ],
+      [
+        {
+          "id": 65,
+          "name": "Alakazam",
+          "requirement": "Trade"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 68,
+    "name": "Machamp",
+    "types": [
+      "Fighting"
+    ],
+    "height": 1.6,
+    "weight": 130,
+    "baseExperience": 227,
+    "abilities": [
+      {
+        "name": "Guts",
+        "isHidden": false
+      },
+      {
+        "name": "No Guard",
+        "isHidden": false
+      },
+      {
+        "name": "Steadfast",
+        "isHidden": true
+      }
+    ],
+    "stats": [
+      {
+        "name": "HP",
+        "shortName": "HP",
+        "value": 90
+      },
+      {
+        "name": "Attack",
+        "shortName": "Attack",
+        "value": 130
+      },
+      {
+        "name": "Defense",
+        "shortName": "Defense",
+        "value": 80
+      },
+      {
+        "name": "Special Attack",
+        "shortName": "Sp. Atk",
+        "value": 65
+      },
+      {
+        "name": "Special Defense",
+        "shortName": "Sp. Def",
+        "value": 85
+      },
+      {
+        "name": "Speed",
+        "shortName": "Speed",
+        "value": 55
+      }
+    ],
+    "statTotal": 505,
+    "description": "It uses its four powerful arms to pin the limbs of its foe, then throws the victim over the horizon.",
+    "habitat": "Mountain",
+    "eggGroups": [
+      "Human-Like"
+    ],
+    "growthRate": "Medium Slow",
+    "captureRate": 45,
+    "baseHappiness": 70,
+    "evolutionStages": [
+      [
+        {
+          "id": 66,
+          "name": "Machop",
+          "requirement": ""
+        }
+      ],
+      [
+        {
+          "id": 67,
+          "name": "Machoke",
+          "requirement": "Level 28"
+        }
+      ],
+      [
+        {
+          "id": 68,
+          "name": "Machamp",
+          "requirement": "Trade"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 74,
+    "name": "Geodude",
+    "types": [
+      "Rock",
+      "Ground"
+    ],
+    "height": 0.4,
+    "weight": 20,
+    "baseExperience": 60,
+    "abilities": [
+      {
+        "name": "Rock Head",
+        "isHidden": false
+      },
+      {
+        "name": "Sturdy",
+        "isHidden": false
+      },
+      {
+        "name": "Sand Veil",
+        "isHidden": true
+      }
+    ],
+    "stats": [
+      {
+        "name": "HP",
+        "shortName": "HP",
+        "value": 40
+      },
+      {
+        "name": "Attack",
+        "shortName": "Attack",
+        "value": 80
+      },
+      {
+        "name": "Defense",
+        "shortName": "Defense",
+        "value": 100
+      },
+      {
+        "name": "Special Attack",
+        "shortName": "Sp. Atk",
+        "value": 30
+      },
+      {
+        "name": "Special Defense",
+        "shortName": "Sp. Def",
+        "value": 30
+      },
+      {
+        "name": "Speed",
+        "shortName": "Speed",
+        "value": 20
+      }
+    ],
+    "statTotal": 300,
+    "description": "Most people may not notice, but a closer look should reveal that there are many Geodude around.",
+    "habitat": "Mountain",
+    "eggGroups": [
+      "Mineral"
+    ],
+    "growthRate": "Medium Slow",
+    "captureRate": 255,
+    "baseHappiness": 70,
+    "evolutionStages": [
+      [
+        {
+          "id": 74,
+          "name": "Geodude",
+          "requirement": ""
+        }
+      ],
+      [
+        {
+          "id": 75,
+          "name": "Graveler",
+          "requirement": "Level 25"
+        }
+      ],
+      [
+        {
+          "id": 76,
+          "name": "Golem",
+          "requirement": "Trade"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 94,
+    "name": "Gengar",
+    "types": [
+      "Ghost",
+      "Poison"
+    ],
+    "height": 1.5,
+    "weight": 40.5,
+    "baseExperience": 225,
+    "abilities": [
+      {
+        "name": "Cursed Body",
+        "isHidden": false
+      }
+    ],
+    "stats": [
+      {
+        "name": "HP",
+        "shortName": "HP",
+        "value": 60
+      },
+      {
+        "name": "Attack",
+        "shortName": "Attack",
+        "value": 65
+      },
+      {
+        "name": "Defense",
+        "shortName": "Defense",
+        "value": 60
+      },
+      {
+        "name": "Special Attack",
+        "shortName": "Sp. Atk",
+        "value": 130
+      },
+      {
+        "name": "Special Defense",
+        "shortName": "Sp. Def",
+        "value": 75
+      },
+      {
+        "name": "Speed",
+        "shortName": "Speed",
+        "value": 110
+      }
+    ],
+    "statTotal": 500,
+    "description": "It hides in shadows. It is said that in rooms where Gengar is hiding, the temperature drops by nearly 10 degrees Fahrenheit.",
+    "habitat": "Cave",
+    "eggGroups": [
+      "Amorphous"
+    ],
+    "growthRate": "Medium Slow",
+    "captureRate": 45,
+    "baseHappiness": 70,
+    "evolutionStages": [
+      [
+        {
+          "id": 92,
+          "name": "Gastly",
+          "requirement": ""
+        }
+      ],
+      [
+        {
+          "id": 93,
+          "name": "Haunter",
+          "requirement": "Level 25"
+        }
+      ],
+      [
+        {
+          "id": 94,
+          "name": "Gengar",
+          "requirement": "Trade"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 95,
+    "name": "Onix",
+    "types": [
+      "Rock",
+      "Ground"
+    ],
+    "height": 8.8,
+    "weight": 210,
+    "baseExperience": 77,
+    "abilities": [
+      {
+        "name": "Rock Head",
+        "isHidden": false
+      },
+      {
+        "name": "Sturdy",
+        "isHidden": false
+      },
+      {
+        "name": "Weak Armor",
+        "isHidden": true
+      }
+    ],
+    "stats": [
+      {
+        "name": "HP",
+        "shortName": "HP",
+        "value": 35
+      },
+      {
+        "name": "Attack",
+        "shortName": "Attack",
+        "value": 45
+      },
+      {
+        "name": "Defense",
+        "shortName": "Defense",
+        "value": 160
+      },
+      {
+        "name": "Special Attack",
+        "shortName": "Sp. Atk",
+        "value": 30
+      },
+      {
+        "name": "Special Defense",
+        "shortName": "Sp. Def",
+        "value": 45
+      },
+      {
+        "name": "Speed",
+        "shortName": "Speed",
+        "value": 70
+      }
+    ],
+    "statTotal": 385,
+    "description": "It usually lives underground. It searches for food while boring its way through the ground at 50 mph.",
+    "habitat": "Cave",
+    "eggGroups": [
+      "Mineral"
+    ],
+    "growthRate": "Medium",
+    "captureRate": 45,
+    "baseHappiness": 70,
+    "evolutionStages": [
+      [
+        {
+          "id": 95,
+          "name": "Onix",
+          "requirement": ""
+        }
+      ],
+      [
+        {
+          "id": 208,
+          "name": "Steelix",
+          "requirement": "Trade holding Metal Coat"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 104,
+    "name": "Cubone",
+    "types": [
+      "Ground"
+    ],
+    "height": 0.4,
+    "weight": 6.5,
+    "baseExperience": 64,
+    "abilities": [
+      {
+        "name": "Rock Head",
+        "isHidden": false
+      },
+      {
+        "name": "Lightning Rod",
+        "isHidden": false
+      },
+      {
+        "name": "Battle Armor",
+        "isHidden": true
+      }
+    ],
+    "stats": [
+      {
+        "name": "HP",
+        "shortName": "HP",
+        "value": 50
+      },
+      {
+        "name": "Attack",
+        "shortName": "Attack",
+        "value": 50
+      },
+      {
+        "name": "Defense",
+        "shortName": "Defense",
+        "value": 95
+      },
+      {
+        "name": "Special Attack",
+        "shortName": "Sp. Atk",
+        "value": 40
+      },
+      {
+        "name": "Special Defense",
+        "shortName": "Sp. Def",
+        "value": 50
+      },
+      {
+        "name": "Speed",
+        "shortName": "Speed",
+        "value": 35
+      }
+    ],
+    "statTotal": 320,
+    "description": "When it thinks of its dead mother, it cries. Its crying makes the skull it wears rattle hollowly.",
+    "habitat": "Mountain",
+    "eggGroups": [
+      "Monster"
+    ],
+    "growthRate": "Medium",
+    "captureRate": 190,
+    "baseHappiness": 70,
+    "evolutionStages": [
+      [
+        {
+          "id": 104,
+          "name": "Cubone",
+          "requirement": ""
+        }
+      ],
+      [
+        {
+          "id": 105,
+          "name": "Marowak",
+          "requirement": "Level 28"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 123,
+    "name": "Scyther",
+    "types": [
+      "Bug",
+      "Flying"
+    ],
+    "height": 1.5,
+    "weight": 56,
+    "baseExperience": 100,
+    "abilities": [
+      {
+        "name": "Swarm",
+        "isHidden": false
+      },
+      {
+        "name": "Technician",
+        "isHidden": false
+      },
+      {
+        "name": "Steadfast",
+        "isHidden": true
+      }
+    ],
+    "stats": [
+      {
+        "name": "HP",
+        "shortName": "HP",
+        "value": 70
+      },
+      {
+        "name": "Attack",
+        "shortName": "Attack",
+        "value": 110
+      },
+      {
+        "name": "Defense",
+        "shortName": "Defense",
+        "value": 80
+      },
+      {
+        "name": "Special Attack",
+        "shortName": "Sp. Atk",
+        "value": 55
+      },
+      {
+        "name": "Special Defense",
+        "shortName": "Sp. Def",
+        "value": 80
+      },
+      {
+        "name": "Speed",
+        "shortName": "Speed",
+        "value": 105
+      }
+    ],
+    "statTotal": 500,
+    "description": "It tears and shreds prey with its wickedly sharp scythes. It very rarely spreads its wings to fly.",
+    "habitat": "Grassland",
+    "eggGroups": [
+      "Bug"
+    ],
+    "growthRate": "Medium",
+    "captureRate": 45,
+    "baseHappiness": 70,
+    "evolutionStages": [
+      [
+        {
+          "id": 123,
+          "name": "Scyther",
+          "requirement": ""
+        }
+      ],
+      [
+        {
+          "id": 212,
+          "name": "Scizor",
+          "requirement": "Trade holding Metal Coat"
+        },
+        {
+          "id": 900,
+          "name": "Kleavor",
+          "requirement": "Use Black Augurite"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 129,
+    "name": "Magikarp",
+    "types": [
+      "Water"
+    ],
+    "height": 0.9,
+    "weight": 10,
+    "baseExperience": 40,
+    "abilities": [
+      {
+        "name": "Swift Swim",
+        "isHidden": false
+      },
+      {
+        "name": "Rattled",
+        "isHidden": true
+      }
+    ],
+    "stats": [
+      {
+        "name": "HP",
+        "shortName": "HP",
+        "value": 20
+      },
+      {
+        "name": "Attack",
+        "shortName": "Attack",
+        "value": 10
+      },
+      {
+        "name": "Defense",
+        "shortName": "Defense",
+        "value": 55
+      },
+      {
+        "name": "Special Attack",
+        "shortName": "Sp. Atk",
+        "value": 15
+      },
+      {
+        "name": "Special Defense",
+        "shortName": "Sp. Def",
+        "value": 20
+      },
+      {
+        "name": "Speed",
+        "shortName": "Speed",
+        "value": 80
+      }
+    ],
+    "statTotal": 200,
+    "description": "It is virtually worthless in terms of both power and speed. It is the weakest and most pathetic Pokémon in the world.",
+    "habitat": "Waters Edge",
+    "eggGroups": [
+      "Water 2",
+      "Dragon"
+    ],
+    "growthRate": "Slow",
+    "captureRate": 255,
+    "baseHappiness": 70,
+    "evolutionStages": [
+      [
+        {
+          "id": 129,
+          "name": "Magikarp",
+          "requirement": ""
+        }
+      ],
+      [
+        {
+          "id": 130,
+          "name": "Gyarados",
+          "requirement": "Level 20"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 130,
+    "name": "Gyarados",
+    "types": [
+      "Water",
+      "Flying"
+    ],
+    "height": 6.5,
+    "weight": 235,
+    "baseExperience": 189,
+    "abilities": [
+      {
+        "name": "Intimidate",
+        "isHidden": false
+      },
+      {
+        "name": "Moxie",
+        "isHidden": true
+      }
+    ],
+    "stats": [
+      {
+        "name": "HP",
+        "shortName": "HP",
+        "value": 95
+      },
+      {
+        "name": "Attack",
+        "shortName": "Attack",
+        "value": 125
+      },
+      {
+        "name": "Defense",
+        "shortName": "Defense",
+        "value": 79
+      },
+      {
+        "name": "Special Attack",
+        "shortName": "Sp. Atk",
+        "value": 60
+      },
+      {
+        "name": "Special Defense",
+        "shortName": "Sp. Def",
+        "value": 100
+      },
+      {
+        "name": "Speed",
+        "shortName": "Speed",
+        "value": 81
+      }
+    ],
+    "statTotal": 540,
+    "description": "In ancient literature, there is a record of a Gyarados that razed a village when violence flared.",
+    "habitat": "Waters Edge",
+    "eggGroups": [
+      "Water 2",
+      "Dragon"
+    ],
+    "growthRate": "Slow",
+    "captureRate": 45,
+    "baseHappiness": 70,
+    "evolutionStages": [
+      [
+        {
+          "id": 129,
+          "name": "Magikarp",
+          "requirement": ""
+        }
+      ],
+      [
+        {
+          "id": 130,
+          "name": "Gyarados",
+          "requirement": "Level 20"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 131,
+    "name": "Lapras",
+    "types": [
+      "Water",
+      "Ice"
+    ],
+    "height": 2.5,
+    "weight": 220,
+    "baseExperience": 187,
+    "abilities": [
+      {
+        "name": "Water Absorb",
+        "isHidden": false
+      },
+      {
+        "name": "Shell Armor",
+        "isHidden": false
+      },
+      {
+        "name": "Hydration",
+        "isHidden": true
+      }
+    ],
+    "stats": [
+      {
+        "name": "HP",
+        "shortName": "HP",
+        "value": 130
+      },
+      {
+        "name": "Attack",
+        "shortName": "Attack",
+        "value": 85
+      },
+      {
+        "name": "Defense",
+        "shortName": "Defense",
+        "value": 80
+      },
+      {
+        "name": "Special Attack",
+        "shortName": "Sp. Atk",
+        "value": 85
+      },
+      {
+        "name": "Special Defense",
+        "shortName": "Sp. Def",
+        "value": 95
+      },
+      {
+        "name": "Speed",
+        "shortName": "Speed",
+        "value": 60
+      }
+    ],
+    "statTotal": 535,
+    "description": "Able to understand human speech and very intelligent, it loves to swim in the sea with people on its back.",
+    "habitat": "Sea",
+    "eggGroups": [
+      "Monster",
+      "Water 1"
+    ],
+    "growthRate": "Slow",
+    "captureRate": 45,
+    "baseHappiness": 70,
+    "evolutionStages": [
+      [
+        {
+          "id": 131,
+          "name": "Lapras",
+          "requirement": ""
+        }
+      ]
+    ]
+  },
+  {
+    "id": 133,
+    "name": "Eevee",
+    "types": [
+      "Normal"
+    ],
+    "height": 0.3,
+    "weight": 6.5,
+    "baseExperience": 65,
+    "abilities": [
+      {
+        "name": "Run Away",
+        "isHidden": false
+      },
+      {
+        "name": "Adaptability",
+        "isHidden": false
+      },
+      {
+        "name": "Anticipation",
+        "isHidden": true
+      }
+    ],
+    "stats": [
+      {
+        "name": "HP",
+        "shortName": "HP",
+        "value": 55
+      },
+      {
+        "name": "Attack",
+        "shortName": "Attack",
+        "value": 55
+      },
+      {
+        "name": "Defense",
+        "shortName": "Defense",
+        "value": 50
+      },
+      {
+        "name": "Special Attack",
+        "shortName": "Sp. Atk",
+        "value": 45
+      },
+      {
+        "name": "Special Defense",
+        "shortName": "Sp. Def",
+        "value": 65
+      },
+      {
+        "name": "Speed",
+        "shortName": "Speed",
+        "value": 55
+      }
+    ],
+    "statTotal": 325,
+    "description": "Thanks to its unstable genetic makeup, this special Pokémon conceals many different possible evolutions.",
+    "habitat": "Urban",
+    "eggGroups": [
+      "Field"
+    ],
+    "growthRate": "Medium",
+    "captureRate": 45,
+    "baseHappiness": 70,
+    "evolutionStages": [
+      [
+        {
+          "id": 133,
+          "name": "Eevee",
+          "requirement": ""
+        }
+      ],
+      [
+        {
+          "id": 134,
+          "name": "Vaporeon",
+          "requirement": "Use Water Stone"
+        },
+        {
+          "id": 135,
+          "name": "Jolteon",
+          "requirement": "Use Thunder Stone"
+        },
+        {
+          "id": 136,
+          "name": "Flareon",
+          "requirement": "Use Fire Stone"
+        },
+        {
+          "id": 196,
+          "name": "Espeon",
+          "requirement": "Level up with high friendship (day)"
+        },
+        {
+          "id": 197,
+          "name": "Umbreon",
+          "requirement": "Level up with high friendship (night)"
+        },
+        {
+          "id": 470,
+          "name": "Leafeon",
+          "requirement": "Use Leaf Stone"
+        },
+        {
+          "id": 471,
+          "name": "Glaceon",
+          "requirement": "Use Ice Stone"
+        },
+        {
+          "id": 700,
+          "name": "Sylveon",
+          "requirement": "Level up with high friendship knowing a Fairy move"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 143,
+    "name": "Snorlax",
+    "types": [
+      "Normal"
+    ],
+    "height": 2.1,
+    "weight": 460,
+    "baseExperience": 189,
+    "abilities": [
+      {
+        "name": "Immunity",
+        "isHidden": false
+      },
+      {
+        "name": "Thick Fat",
+        "isHidden": false
+      },
+      {
+        "name": "Gluttony",
+        "isHidden": true
+      }
+    ],
+    "stats": [
+      {
+        "name": "HP",
+        "shortName": "HP",
+        "value": 160
+      },
+      {
+        "name": "Attack",
+        "shortName": "Attack",
+        "value": 110
+      },
+      {
+        "name": "Defense",
+        "shortName": "Defense",
+        "value": 65
+      },
+      {
+        "name": "Special Attack",
+        "shortName": "Sp. Atk",
+        "value": 65
+      },
+      {
+        "name": "Special Defense",
+        "shortName": "Sp. Def",
+        "value": 110
+      },
+      {
+        "name": "Speed",
+        "shortName": "Speed",
+        "value": 30
+      }
+    ],
+    "statTotal": 540,
+    "description": "Its stomach’s digestive juices can dissolve any kind of poison. Eating things off the ground doesn’t bother it at all.",
+    "habitat": "Mountain",
+    "eggGroups": [
+      "Monster"
+    ],
+    "growthRate": "Slow",
+    "captureRate": 25,
+    "baseHappiness": 70,
+    "evolutionStages": [
+      [
+        {
+          "id": 446,
+          "name": "Munchlax",
+          "requirement": ""
+        }
+      ],
+      [
+        {
+          "id": 143,
+          "name": "Snorlax",
+          "requirement": "Level up with high friendship"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 149,
+    "name": "Dragonite",
+    "types": [
+      "Dragon",
+      "Flying"
+    ],
+    "height": 2.2,
+    "weight": 210,
+    "baseExperience": 270,
+    "abilities": [
+      {
+        "name": "Inner Focus",
+        "isHidden": false
+      },
+      {
+        "name": "Multiscale",
+        "isHidden": true
+      }
+    ],
+    "stats": [
+      {
+        "name": "HP",
+        "shortName": "HP",
+        "value": 91
+      },
+      {
+        "name": "Attack",
+        "shortName": "Attack",
+        "value": 134
+      },
+      {
+        "name": "Defense",
+        "shortName": "Defense",
+        "value": 95
+      },
+      {
+        "name": "Special Attack",
+        "shortName": "Sp. Atk",
+        "value": 100
+      },
+      {
+        "name": "Special Defense",
+        "shortName": "Sp. Def",
+        "value": 100
+      },
+      {
+        "name": "Speed",
+        "shortName": "Speed",
+        "value": 80
+      }
+    ],
+    "statTotal": 600,
+    "description": "It is said to make its home somewhere in the sea. It guides wrecked ships to shore.",
+    "habitat": "Waters Edge",
+    "eggGroups": [
+      "Water 1",
+      "Dragon"
+    ],
+    "growthRate": "Slow",
+    "captureRate": 45,
+    "baseHappiness": 35,
+    "evolutionStages": [
+      [
+        {
+          "id": 147,
+          "name": "Dratini",
+          "requirement": ""
+        }
+      ],
+      [
+        {
+          "id": 148,
+          "name": "Dragonair",
+          "requirement": "Level 30"
+        }
+      ],
+      [
+        {
+          "id": 149,
+          "name": "Dragonite",
+          "requirement": "Level 55"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 150,
+    "name": "Mewtwo",
+    "types": [
+      "Psychic"
+    ],
+    "height": 2,
+    "weight": 122,
+    "baseExperience": 306,
+    "abilities": [
+      {
+        "name": "Pressure",
+        "isHidden": false
+      },
+      {
+        "name": "Unnerve",
+        "isHidden": true
+      }
+    ],
+    "stats": [
+      {
+        "name": "HP",
+        "shortName": "HP",
+        "value": 106
+      },
+      {
+        "name": "Attack",
+        "shortName": "Attack",
+        "value": 110
+      },
+      {
+        "name": "Defense",
+        "shortName": "Defense",
+        "value": 90
+      },
+      {
+        "name": "Special Attack",
+        "shortName": "Sp. Atk",
+        "value": 154
+      },
+      {
+        "name": "Special Defense",
+        "shortName": "Sp. Def",
+        "value": 90
+      },
+      {
+        "name": "Speed",
+        "shortName": "Speed",
+        "value": 130
+      }
+    ],
+    "statTotal": 680,
+    "description": "It was created by a scientist after years of horrific gene-splicing and DNA-engineering experiments.",
+    "habitat": "Rare",
+    "eggGroups": [
+      "Undiscovered"
+    ],
+    "growthRate": "Slow",
+    "captureRate": 3,
+    "baseHappiness": 0,
+    "evolutionStages": [
+      [
+        {
+          "id": 150,
+          "name": "Mewtwo",
+          "requirement": ""
+        }
+      ]
+    ]
+  },
+  {
+    "id": 151,
+    "name": "Mew",
+    "types": [
+      "Psychic"
+    ],
+    "height": 0.4,
+    "weight": 4,
+    "baseExperience": 270,
+    "abilities": [
+      {
+        "name": "Synchronize",
+        "isHidden": false
+      }
+    ],
+    "stats": [
+      {
+        "name": "HP",
+        "shortName": "HP",
+        "value": 100
+      },
+      {
+        "name": "Attack",
+        "shortName": "Attack",
+        "value": 100
+      },
+      {
+        "name": "Defense",
+        "shortName": "Defense",
+        "value": 100
+      },
+      {
+        "name": "Special Attack",
+        "shortName": "Sp. Atk",
+        "value": 100
+      },
+      {
+        "name": "Special Defense",
+        "shortName": "Sp. Def",
+        "value": 100
+      },
+      {
+        "name": "Speed",
+        "shortName": "Speed",
+        "value": 100
+      }
+    ],
+    "statTotal": 600,
+    "description": "Because it can use all kinds of moves, many scientists believe Mew to be the ancestor of Pokémon.",
+    "habitat": "Rare",
+    "eggGroups": [
+      "Undiscovered"
+    ],
+    "growthRate": "Medium Slow",
+    "captureRate": 45,
+    "baseHappiness": 100,
+    "evolutionStages": [
+      [
+        {
+          "id": 151,
+          "name": "Mew",
+          "requirement": ""
+        }
+      ]
+    ]
+  }
+]
