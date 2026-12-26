@@ -21,7 +21,7 @@ export default function NavBar({ teamCount }) {
         </span>
 
         <NavLink to="/" end className={linkStyle}>
-          Roster
+         Field Guide
         </NavLink>
 
         {/* <NavLink to="/pokemon" end className={linkStyle}>
